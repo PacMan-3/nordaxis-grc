@@ -1,0 +1,152 @@
+{
+  "baseline": [
+    {
+      "id": "payments",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "identity",
+      "encrypted": true,
+      "audit_logging": false,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "ledger",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "portal",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "archive",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": false,
+      "owner": true
+    },
+    {
+      "id": "payroll",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": false
+    }
+  ],
+  "observed": [
+    {
+      "id": "payments",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": false,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "identity",
+      "encrypted": true,
+      "audit_logging": false,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "ledger",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": false,
+      "owner": true
+    },
+    {
+      "id": "portal",
+      "encrypted": false,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "archive",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": false,
+      "owner": true
+    },
+    {
+      "id": "payroll",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": false
+    }
+  ],
+  "remediated": [
+    {
+      "id": "payments",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "identity",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "ledger",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "portal",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    },
+    {
+      "id": "archive",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": false,
+      "owner": true
+    },
+    {
+      "id": "payroll",
+      "encrypted": true,
+      "audit_logging": true,
+      "private": true,
+      "replicated": true,
+      "owner": true
+    }
+  ]
+}

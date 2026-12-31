@@ -1,0 +1,38 @@
+{
+  "assessment-plan": {
+    "uuid": "9caf58ca-eabc-4cfb-a47a-4fd87a20e46c",
+    "metadata": {
+      "title": "NordAxis configuration gate",
+      "version": "1.0",
+      "last-modified": "2026-09-30T16:30:00Z",
+      "oscal-version": "1.1.2"
+    },
+    "import-ssp": {
+      "href": "urn:uuid:fb8694ef-0645-4b9b-adfe-b719a3262d54",
+      "remarks": "Logical identifier of the fictional service boundary. No external system security plan is published."
+    },
+    "reviewed-controls": {
+      "control-selections": [
+        {
+          "include-controls": [
+            {
+              "control-id": "sc-28"
+            },
+            {
+              "control-id": "au-2"
+            },
+            {
+              "control-id": "sc-7"
+            },
+            {
+              "control-id": "cp-9"
+            },
+            {
+              "control-id": "cm-8"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
